@@ -1,0 +1,81 @@
+# Default configuration for Part 2. Every value here is PRE-SPECIFIED before benchmarking
+# (addresses Part 1 feedback: optimiser, lr, batch size, iterations, noise schedule and the
+# practical-equivalence margin must be fixed up front). Changing a value after results exist
+# changes its hash, so cached results are recomputed instead of silently reused.
+seed: 42
+
+paths:
+  data: data
+  runs: runs          # training runs + checkpoints (resumable)
+  models: models      # frozen, versioned models (never overwritten)
+  calib: calib        # cached calibration trajectories statistics
+  results: results    # cached per-condition evaluation results
+  report: report_assets
+
+data:
+  image_size: 32      # MNIST 28x28 zero-padded to 32x32, scaled to [-1, 1]
+  limit: null         # use only the first N training images (smoke tests)
+
+model:                # shared time-conditioned U-Net (paper Table I), ~4.5M parameters
+  base_ch: 64
+  ch_mult: [1, 2, 4]  # channels [64, 128, 256]
+  attn_levels: [1]    # self-attention at 16x16 (128 channels)
+  temb_dim: 256
+  groups: 8
+
+diffusion:            # DDPM noise schedule (Ho et al. 2020), shared by training and the PF-ODE sampler
+  T: 1000
+  beta_start: 1.0e-4
+  beta_end: 0.02
+  tau_min: 0.001      # diffusion time clamp: tau in [0.001, 1] (Part 1, Eq. 5)
+
+train:                # identical for both objectives
+  max_steps: 40000    # can be raised later with --resume --set train.max_steps=...
+  batch_size: 128
+  optimizer: adamw
+  lr: 2.0e-4
+  warmup_steps: 500
+  weight_decay: 0.0
+  grad_clip: 1.0
+  ema_decay: 0.999
+  save_every: 2000
+  keep_last: 3
+  keep_every: 10000   # permanent milestone checkpoints
+  log_every: 100
+  device: auto
+
+classifier:           # frozen digit classifier used as the primary feature extractor
+  epochs: 3
+  batch_size: 256
+  lr: 1.0e-3
+  feat_dim: 128
+
+calibration:
+  K: 1000             # reference Euler intervals
+  M_list: [8, 32, 128]
+  reps: 5
+  seed_base: 12345
+  lam: 0.1            # uniform mixture weight lambda (Eq. 7)
+  p_list: [0.5, 1.0]  # exponent p of the variation rule
+  offset_rel: 1.0e-3  # small positive offset added to a_i (relative to mean a), Part 1 feedback
+  gits_comp: 1.15     # GITS compensation coefficient (Part 1 Sec 3.3)
+
+evaluation:
+  nfe_list: [10, 20, 40]
+  reference_nfe: 200  # high-NFE uniform Euler reference
+  n_images: 10000
+  batch_size: 1000
+  eval_seed: 777
+  knn_k: 3
+  inception: true     # secondary torchvision-Inception FD (needs weight download)
+  inception_reps: 1   # only repeat 0 gets an Inception FD (cost)
+  save_samples: 64
+
+stats:
+  equivalence_margin_rel: 0.05  # practical-equivalence margin = 5% of the uniform-schedule FD (H2)
+  alpha: 0.05
+
+benchmark:
+  batch_sizes: [1, 256]
+  warmup: 10
+  repeats: 50

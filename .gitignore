@@ -1,0 +1,11 @@
+# data and large training artefacts (re-created by the scripts)
+data/
+runs/*/ckpt/
+calib/
+smoke/
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

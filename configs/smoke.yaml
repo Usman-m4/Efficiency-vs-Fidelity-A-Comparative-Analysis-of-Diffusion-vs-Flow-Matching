@@ -1,0 +1,9 @@
+# Tiny settings: checks the whole pipeline end-to-end on a laptop CPU in minutes. Not for results.
+data: {limit: 512}
+model: {base_ch: 16, ch_mult: [1, 2, 4], temb_dim: 64, groups: 4}
+train: {max_steps: 30, batch_size: 32, save_every: 10, keep_last: 2, keep_every: 20, log_every: 5, warmup_steps: 5}
+classifier: {epochs: 1, batch_size: 128, feat_dim: 32}
+calibration: {K: 40, M_list: [2, 4], reps: 2}
+evaluation: {nfe_list: [4, 8], reference_nfe: 16, n_images: 128, batch_size: 64, save_samples: 16}
+benchmark: {batch_sizes: [1, 16], warmup: 1, repeats: 3}
+paths: {data: data, runs: smoke/runs, models: smoke/models, calib: smoke/calib, results: smoke/results, report: smoke/report_assets}
