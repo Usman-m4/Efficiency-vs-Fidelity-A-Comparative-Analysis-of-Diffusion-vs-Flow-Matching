@@ -1,0 +1,85 @@
+Downloading: "https://download.pytorch.org/models/inception_v3_google-0cc3c7bd.pth" to /root/.cache/torch/hub/checkpoints/inception_v3_google-0cc3c7bd.pth
+  0%|          | 0.00/104M [00:00<?, ?B/s] 11%|█         | 11.6M/104M [00:00<00:00, 122MB/s] 28%|██▊       | 28.9M/104M [00:00<00:00, 156MB/s] 44%|████▍     | 46.1M/104M [00:00<00:00, 167MB/s] 61%|██████    | 63.2M/104M [00:00<00:00, 172MB/s] 78%|███████▊  | 80.6M/104M [00:00<00:00, 175MB/s] 94%|█████████▍| 98.0M/104M [00:00<00:00, 177MB/s]100%|██████████| 104M/104M [00:00<00:00, 174MB/s] 
+/kaggle/working/fm-schedule/fmsched/metrics.py:44: LinAlgWarning: Matrix is singular. The result might be inaccurate or the array might not have a square root.
+  covmean = linalg.sqrtm(s1.dot(s2))  # (scipy >= 1.16 dropped the `disp` argument)
+[ddpm_v1] var_p0.5_N10_M8_r2           FD    72.859 | P 0.718 R 0.912 | gen 59.4s
+[ddpm_v1] var_p0.5_N20_M8_r2           FD    27.375 | P 0.752 R 0.922 | gen 128.0s
+[ddpm_v1] var_p0.5_N40_M8_r2           FD    14.825 | P 0.769 R 0.917 | gen 272.8s
+[ddpm_v1] var_p1.0_N10_M8_r2           FD   120.831 | P 0.694 R 0.903 | gen 68.5s
+[ddpm_v1] var_p1.0_N20_M8_r2           FD    43.420 | P 0.740 R 0.919 | gen 136.9s
+[ddpm_v1] var_p1.0_N40_M8_r2           FD    19.459 | P 0.762 R 0.922 | gen 272.0s
+[ddpm_v1] gits_N10_M8_r2               FD    59.419 | P 0.731 R 0.913 | gen 68.3s
+[ddpm_v1] gits_N20_M8_r2               FD    31.217 | P 0.755 R 0.914 | gen 136.3s
+[ddpm_v1] gits_N40_M8_r2               FD    33.150 | P 0.759 R 0.909 | gen 273.2s
+[ddpm_v1] var_p0.5_N10_M8_r3           FD    72.864 | P 0.719 R 0.912 | gen 68.1s
+[ddpm_v1] var_p0.5_N20_M8_r3           FD    27.052 | P 0.751 R 0.921 | gen 136.1s
+[ddpm_v1] var_p0.5_N40_M8_r3           FD    14.654 | P 0.769 R 0.917 | gen 272.2s
+[ddpm_v1] var_p1.0_N10_M8_r3           FD   118.765 | P 0.696 R 0.905 | gen 68.4s
+[ddpm_v1] var_p1.0_N20_M8_r3           FD    42.919 | P 0.740 R 0.920 | gen 136.6s
+[ddpm_v1] var_p1.0_N40_M8_r3           FD    19.183 | P 0.762 R 0.921 | gen 273.3s
+[ddpm_v1] gits_N10_M8_r3               FD    57.990 | P 0.730 R 0.916 | gen 68.1s
+[ddpm_v1] gits_N20_M8_r3               FD    28.961 | P 0.757 R 0.913 | gen 136.8s
+[ddpm_v1] gits_N40_M8_r3               FD    30.924 | P 0.760 R 0.909 | gen 272.9s
+[ddpm_v1] var_p0.5_N10_M8_r4           FD    72.113 | P 0.717 R 0.914 | gen 68.2s
+[ddpm_v1] var_p0.5_N20_M8_r4           FD    27.118 | P 0.752 R 0.921 | gen 136.6s
+[ddpm_v1] var_p0.5_N40_M8_r4           FD    14.669 | P 0.769 R 0.918 | gen 272.6s
+[ddpm_v1] var_p1.0_N10_M8_r4           FD   120.922 | P 0.695 R 0.904 | gen 67.9s
+[ddpm_v1] var_p1.0_N20_M8_r4           FD    43.745 | P 0.739 R 0.920 | gen 136.3s
+[ddpm_v1] var_p1.0_N40_M8_r4           FD    19.810 | P 0.761 R 0.922 | gen 272.4s
+[ddpm_v1] gits_N10_M8_r4               FD    57.652 | P 0.730 R 0.914 | gen 68.1s
+[ddpm_v1] gits_N20_M8_r4               FD    29.966 | P 0.757 R 0.913 | gen 136.5s
+[ddpm_v1] gits_N40_M8_r4               FD    30.294 | P 0.761 R 0.909 | gen 273.2s
+[ddpm_v1] var_p0.5_N10_M32_r2          FD    73.108 | P 0.718 R 0.913 | gen 68.0s
+[ddpm_v1] var_p0.5_N20_M32_r2          FD    27.277 | P 0.751 R 0.921 | gen 136.4s
+[ddpm_v1] var_p0.5_N40_M32_r2          FD    14.766 | P 0.769 R 0.917 | gen 272.9s
+[ddpm_v1] var_p1.0_N10_M32_r2          FD   119.538 | P 0.695 R 0.904 | gen 68.3s
+[ddpm_v1] var_p1.0_N20_M32_r2          FD    43.076 | P 0.740 R 0.919 | gen 136.0s
+[ddpm_v1] var_p1.0_N40_M32_r2          FD    19.281 | P 0.762 R 0.921 | gen 273.1s
+[ddpm_v1] gits_N10_M32_r2              FD    57.724 | P 0.730 R 0.916 | gen 68.2s
+[ddpm_v1] gits_N20_M32_r2              FD    30.645 | P 0.754 R 0.915 | gen 136.6s
+[ddpm_v1] gits_N40_M32_r2              FD    31.109 | P 0.760 R 0.909 | gen 273.5s
+[ddpm_v1] var_p0.5_N10_M32_r3          FD    73.091 | P 0.719 R 0.913 | gen 68.2s
+[ddpm_v1] var_p0.5_N20_M32_r3          FD    27.178 | P 0.750 R 0.921 | gen 136.8s
+[ddpm_v1] var_p0.5_N40_M32_r3          FD    14.718 | P 0.768 R 0.917 | gen 273.7s
+[ddpm_v1] var_p1.0_N10_M32_r3          FD   119.249 | P 0.694 R 0.904 | gen 68.5s
+[ddpm_v1] var_p1.0_N20_M32_r3          FD    42.974 | P 0.740 R 0.920 | gen 137.1s
+[ddpm_v1] var_p1.0_N40_M32_r3          FD    19.264 | P 0.762 R 0.921 | gen 274.1s
+[ddpm_v1] gits_N10_M32_r3              FD    57.724 | P 0.730 R 0.916 | gen 68.6s
+[ddpm_v1] gits_N20_M32_r3              FD    30.265 | P 0.756 R 0.914 | gen 136.6s
+[ddpm_v1] gits_N40_M32_r3              FD    30.851 | P 0.760 R 0.909 | gen 273.3s
+[ddpm_v1] var_p0.5_N10_M32_r4          FD    72.753 | P 0.718 R 0.913 | gen 68.4s
+[ddpm_v1] var_p0.5_N20_M32_r4          FD    27.241 | P 0.751 R 0.921 | gen 137.0s
+[ddpm_v1] var_p0.5_N40_M32_r4          FD    14.744 | P 0.769 R 0.917 | gen 273.0s
+[ddpm_v1] var_p1.0_N10_M32_r4          FD   120.044 | P 0.695 R 0.904 | gen 68.4s
+[ddpm_v1] var_p1.0_N20_M32_r4          FD    43.226 | P 0.739 R 0.920 | gen 136.7s
+[ddpm_v1] var_p1.0_N40_M32_r4          FD    19.335 | P 0.761 R 0.922 | gen 272.8s
+[ddpm_v1] gits_N10_M32_r4              FD    57.471 | P 0.732 R 0.916 | gen 68.3s
+[ddpm_v1] gits_N20_M32_r4              FD    30.201 | P 0.756 R 0.914 | gen 136.6s
+[ddpm_v1] gits_N40_M32_r4              FD    30.972 | P 0.761 R 0.910 | gen 273.7s
+[ddpm_v1] var_p0.5_N10_M128_r2         FD    73.198 | P 0.718 R 0.912 | gen 68.3s
+[ddpm_v1] var_p0.5_N20_M128_r2         FD    27.223 | P 0.751 R 0.921 | gen 136.9s
+[ddpm_v1] var_p0.5_N40_M128_r2         FD    14.732 | P 0.768 R 0.917 | gen 274.2s
+[ddpm_v1] var_p1.0_N10_M128_r2         FD   119.409 | P 0.694 R 0.904 | gen 68.4s
+[ddpm_v1] var_p1.0_N20_M128_r2         FD    43.007 | P 0.740 R 0.919 | gen 136.6s
+[ddpm_v1] var_p1.0_N40_M128_r2         FD    19.243 | P 0.762 R 0.921 | gen 272.5s
+[ddpm_v1] gits_N10_M128_r2             FD    57.655 | P 0.730 R 0.916 | gen 68.3s
+[ddpm_v1] gits_N20_M128_r2             FD    31.126 | P 0.755 R 0.914 | gen 136.0s
+[ddpm_v1] gits_N40_M128_r2             FD    30.880 | P 0.760 R 0.909 | gen 273.0s
+[ddpm_v1] var_p0.5_N10_M128_r3         FD    73.060 | P 0.718 R 0.913 | gen 68.3s
+[ddpm_v1] var_p0.5_N20_M128_r3         FD    27.195 | P 0.751 R 0.921 | gen 136.8s
+[ddpm_v1] var_p0.5_N40_M128_r3         FD    14.726 | P 0.768 R 0.917 | gen 273.8s
+[ddpm_v1] var_p1.0_N10_M128_r3         FD   118.941 | P 0.695 R 0.904 | gen 68.4s
+[ddpm_v1] var_p1.0_N20_M128_r3         FD    42.887 | P 0.740 R 0.919 | gen 137.0s
+[ddpm_v1] var_p1.0_N40_M128_r3         FD    19.228 | P 0.762 R 0.921 | gen 273.4s
+[ddpm_v1] gits_N10_M128_r3             FD    57.724 | P 0.730 R 0.916 | gen 68.3s
+[ddpm_v1] gits_N20_M128_r3             FD    30.203 | P 0.756 R 0.914 | gen 136.6s
+[ddpm_v1] gits_N40_M128_r3             FD    31.063 | P 0.761 R 0.909 | gen 272.7s
+[ddpm_v1] var_p0.5_N10_M128_r4         FD    73.113 | P 0.718 R 0.913 | gen 68.4s
+[ddpm_v1] var_p0.5_N20_M128_r4         FD    27.268 | P 0.750 R 0.921 | gen 136.8s
+[ddpm_v1] var_p0.5_N40_M128_r4         FD    14.757 | P 0.769 R 0.917 | gen 273.1s
+[ddpm_v1] var_p1.0_N10_M128_r4         FD   119.761 | P 0.695 R 0.904 | gen 68.3s
+[ddpm_v1] var_p1.0_N20_M128_r4         FD    43.111 | P 0.740 R 0.919 | gen 136.4s
+[ddpm_v1] var_p1.0_N40_M128_r4         FD    19.293 | P 0.762 R 0.922 | gen 272.5s
+[ddpm_v1] gits_N10_M128_r4             FD    57.724 | P 0.730 R 0.916 | gen 68.5s
+[ddpm_v1] gits_N20_M128_r4             FD    31.126 | P 0.755 R 0.914 | gen 136.0s
+[ddpm_v1] gits_N40_M128_r4             FD    31.120 | P 0.760 R 0.909 | gen 272.9s
