@@ -1,0 +1,25 @@
+{
+  "name": "ddpm_v1",
+  "kind": "ddpm",
+  "step": 40000,
+  "run": "ddpm_v1",
+  "arch_hash": "fdbf16877d",
+  "cfg_hash": "4942b9807c",
+  "exported": "2026-12-21 09:37:51",
+  "train_cfg": {
+    "max_steps": 40000,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.0002,
+    "warmup_steps": 500,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "ema_decay": 0.999,
+    "save_every": 2000,
+    "keep_last": 3,
+    "keep_every": 10000,
+    "log_every": 100,
+    "device": "auto"
+  },
+  "last_loss": 0.01593810741789639
+}

@@ -1,0 +1,25 @@
+{
+  "name": "fm_v1",
+  "kind": "fm",
+  "step": 40000,
+  "run": "fm_v1",
+  "arch_hash": "59e26eba97",
+  "cfg_hash": "4942b9807c",
+  "exported": "2026-12-20 20:58:06",
+  "train_cfg": {
+    "max_steps": 40000,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.0002,
+    "warmup_steps": 500,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "ema_decay": 0.999,
+    "save_every": 2000,
+    "keep_last": 3,
+    "keep_every": 10000,
+    "log_every": 100,
+    "device": "auto"
+  },
+  "last_loss": 0.12595493756234646
+}

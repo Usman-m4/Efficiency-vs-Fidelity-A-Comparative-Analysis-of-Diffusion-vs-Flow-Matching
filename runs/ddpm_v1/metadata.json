@@ -1,0 +1,7 @@
+{
+  "run": "ddpm_v1",
+  "kind": "ddpm",
+  "params": 4509761,
+  "parent": null,
+  "arch_hash": "fdbf16877d"
+}
