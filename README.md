@@ -106,6 +106,8 @@ A window opens with two tabs:
 
 ## Results (full run, Kaggle Tesla T4)
 
+All figures and tables are also shown, already run, in [`results.ipynb`](results.ipynb).
+
 Everything below is produced by the code in this repository; the files are included.
 
 | Folder | Contents |
